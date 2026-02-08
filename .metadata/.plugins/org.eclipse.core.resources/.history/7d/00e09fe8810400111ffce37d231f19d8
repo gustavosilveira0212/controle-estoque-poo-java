@@ -1,0 +1,33 @@
+package applications;
+
+import java.util.Scanner;
+import java.util.Locale;
+import logicProduct.Product;
+
+public class Program {
+	public static void main(String[] args) {
+		Locale.setDefault(Locale.US);
+
+		Scanner leitor = new Scanner(System.in);
+		
+		Product product;
+		
+		product = new Product();
+		
+		System.out.print("Digite o nome do produto: ");
+		product.name = leitor.next();
+		
+		System.out.print("Digite o valor do produto: $ ");
+		product.price = leitor.nextDouble();
+		
+		System.out.print("Digite a quantidade do produto: ");
+		product.quantity = leitor.nextInt();
+		
+		double valueGlobal = product.price * product.quantity;
+		
+		System.out.printf("Product data: %s, $ %.2f, % units.%nTotal: %.2f", product.name.toUpperCase(), product.quantity, product.price, valueGlobal);
+		
+		
+		leitor.close();
+	}
+}

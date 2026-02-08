@@ -1,0 +1,46 @@
+package fundamentoJava;
+
+import java.util.Scanner;
+
+public class Topicos {
+	// verificar qual o maior número
+	
+public static int max(int x, int y, int z) {
+	int aux;
+	
+	if (x > y && x > z) {
+		aux = x;
+	} else if (y>z) {
+		aux = y;
+	} else {
+		aux = z;
+	}
+	
+	return aux;
+}
+
+public static void showResult(int value) {
+	System.out.println("Maior número: " + value);
+
+}
+	
+	
+	public static void main(String[] args) {
+	
+		Scanner leitor = new Scanner(System.in);
+		
+		System.out.println("Digite três números: ");
+		int numero1 = leitor.nextInt();
+		int numero2 = leitor.nextInt();
+		int numero3 = leitor.nextInt();
+		
+		// vou criar uma função para retornar ela aq.
+		
+		int higher = max(numero1, numero2, numero3);
+		
+		showResult(higher);
+		
+		leitor.close();
+		
+	}
+}

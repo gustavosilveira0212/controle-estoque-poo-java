@@ -1,0 +1,48 @@
+package applications;
+
+import java.util.Scanner;
+import entities.Triangle;
+import java.util.Locale;
+
+public class Program {
+	public static void main(String[] args) {
+		Locale.setDefault(Locale.US);
+		Scanner leitor = new Scanner(System.in);
+		
+		Triangle x, y;
+		x = new Triangle();
+		y = new Triangle();
+		
+		System.out.println("Digite o primeiro lado de X: ");
+		x.a = leitor.nextDouble();
+		
+		System.out.println("Digite o segundo lado de X: ");
+		x.b = leitor.nextDouble();
+		
+		System.out.println("Digite o terceiro lado de X: ");
+		x.c = leitor.nextDouble();
+		
+		System.out.println("Digite o primeiro lado de Y: ");
+		y.a = leitor.nextDouble();
+		
+		System.out.println("Digite o segundo lado de Y: ");
+		y.b = leitor.nextDouble();
+		
+		System.out.println("Digite o terceiro lado de Y: ");
+		y.c = leitor.nextDouble();
+		
+		double areaX = x.area();
+		double areaY = x.area();
+		
+		System.out.printf("Área de A: %.4f%n", areaX);
+		System.out.printf("Área de Y: %.4f%n", areaY);
+		
+		if (areaX > areaY) {
+			System.out.println("Maior lado: X");
+		} else {
+			System.out.println("Maior lado: Y");
+		}
+		
+		leitor.close();
+	}
+}

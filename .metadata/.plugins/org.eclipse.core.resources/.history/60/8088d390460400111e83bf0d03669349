@@ -1,0 +1,31 @@
+package fundamentoJava;
+
+import java.util.Scanner;
+
+public class Topicos {
+	
+public static boolean ePar (int numero) {
+	if (numero % 2 == 0) {
+		return true;
+	} else {
+		return false;
+	}
+}
+	public static void main(String[] args) {
+		
+		Scanner leitor = new Scanner(System.in);
+		
+		System.out.print("Digite um número: ");
+		int numero = leitor.nextInt();
+		
+		boolean numeroPar = ePar(numero);
+		
+		if (numeroPar) {
+			System.out.println("O número é PAR.");
+		} else {
+			System.out.println("O número é ÍMPAR.");
+		}
+		leitor.close();
+		
+	}
+}

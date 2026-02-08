@@ -1,0 +1,54 @@
+package fundamentoJava;
+
+import java.util.Scanner;
+import java.util.Locale;
+
+public class Topicos {
+	public static void main(String[] args) {
+
+		Locale.setDefault(Locale.US);
+
+		Scanner leitor = new Scanner(System.in);
+
+		double xA, xB, xC, yA, yB, yC;
+
+		System.out.print("Digite o primeiro lado X: ");
+		xA = leitor.nextDouble();
+
+		System.out.print("Digite o segundo lado X: ");
+		xB = leitor.nextDouble();
+
+		System.out.print("Digite o terceiro lado X: ");
+		xC = leitor.nextDouble();
+
+		System.out.print("Digite o primeiro lado Y: ");
+		yA = leitor.nextDouble();
+
+		System.out.print("Digite o segundo lado Y: ");
+		yB = leitor.nextDouble();
+
+		System.out.print("Digite o terceiro lado Y: ");
+		yC = leitor.nextDouble();
+
+		// Cálculo da área:
+
+		double p = (xA + xB + xC) / 2;
+
+		double areaX = Math.sqrt(p * (p - xA) * (p - xB) * (p - xC));
+
+		p = (yA + yB + yC) / 2;
+
+		double areaY = Math.sqrt(p * (p - yA) * (p - yB) * (p - yC));
+
+		System.out.printf("Área do triângulo X: %.4f%n", areaX);
+		System.out.printf("Área do triângulo Y: %.4f%n", areaY);
+
+		if (areaX > areaY) {
+			System.out.println("Maior área: X");
+		} else {
+			System.out.println("Maior área: Y");
+		}
+
+		leitor.close();
+	}
+}
