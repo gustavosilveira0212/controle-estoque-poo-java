@@ -13,3 +13,12 @@ Aplicação de console desenvolvida em Java utilizando Programação Orientada a
 - Métodos
 - Estruturas de repetição
 - Programação Orientada a Objetos (POO)
+
+## Autor
+
+- Gustavo Silveira Prado
+- Projeto desenvolvido para aprendizado
+
+## Status do projeto
+
+🚧 Em desenvolvimento
